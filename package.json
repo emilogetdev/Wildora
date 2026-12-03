@@ -1,0 +1,9 @@
+{
+  "name": "md-rp-discord-bot-endpoint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord interactions endpoint for the MD RP Bot",
+  "dependencies": {
+    "tweetnacl": "^1.0.3"
+  }
+}
